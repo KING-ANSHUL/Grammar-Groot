@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "Grammar Groot",
+  "description": "A grammar learning game that helps children master English grammar rules through interactive lessons and quizzes.",
+  "prompt": ""
+}
